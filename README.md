@@ -9,13 +9,37 @@ I enjoy exploring new ideas in machine learning, language models, memory systems
 
 ---
 
-### 🌍 New Architecture (5)
+# 🐍 VENOM — THE PARASITE ⭐ *My Best Project*
+
+<p align="center">
+  <a href="https://github.com/kapildhinwa2010-dev/VENOM"><b>🔗 github.com/kapildhinwa2010-dev/VENOM</b></a>
+</p>
+
+> **A plug-in layer for ANY AI.** Training-free middleware that gives a model
+> **memory, a clock, and read-access to its own forward pass** — without changing
+> the model, and without training anything.
+>
+> The host model stays the agent. VENOM serves tools. Every intervention is
+> **measured, bounded, and reversible.**
+
+**Why it is special:**
+
+- 🧠 **28 tools** served to any host model — exact recall (`venom.recall`), digest-guarded memory (`venom.remember`), verified answers (`venom.verify`), mistake-driven reflex (`venom.negate`), self-read introspection (`venom.why`, `venom.where`, `venom.check_myself`), bounded self-edit with auto-rollback (`venom.dial`), snapshots, export/import, and more.
+- 🛡️ **The trust contract:** *attach → detach → bit-exact original logits* — measured on real models across three architectures, not just claimed.
+- 🔬 **Measured on real GPT-2:** real entropy/margin uncertainty, layer-wise consensus checks, concept located at layer 9, near-duplicate layer detection — every result carries its own caveat in the payload.
+- 🎯 **Tier 1 + Tier 2:** works fully on open-weight hosts; a proxy serves memory + verify + state to API-only hosts, because an API host has no access to its own internals.
+- 📜 **Honest by design:** [`LIMITATIONS.md`](https://github.com/kapildhinwa2010-dev/VENOM/blob/main/LIMITATIONS.md) states exactly what is proven and what is not, and [`RESEARCH.md`](https://github.com/kapildhinwa2010-dev/VENOM/blob/main/RESEARCH.md) documents the prior art that bounds the novelty claim.
+
+---
+
+### 🌍 New Architecture (6)
 
 - [fluid-ARC](https://github.com/kapildhinwa2010-dev/fluid-ARC) — A numerics-first language model built on sheaf-guided spectral diffusion — every math claim machine-checked (21 self-checks, 59 CI tests).
 - [DNA_DYNIMO](https://github.com/kapildhinwa2010-dev/DNA_DYNIMO) — An experimental PyTorch toolkit exploring Fourier-feature neural fields for matrix generation, budget-aware routing, and a compact causal transformer.
 - [NEXUS-16](https://github.com/kapildhinwa2010-dev/NEXUS-16) — A wave-native, tokenizer-free byte-level semantic encoder crunching text at ~956K tokens/s.
 - [Spiking_GNN](https://github.com/kapildhinwa2010-dev/Spiking_GNN) — A bio-inspired 241M-parameter spiking graph neural network that computes with spikes, not dense activations.
 - [FREQUENCY_EVER](https://github.com/kapildhinwa2010-dev/FREQUENCY_EVER) — A wave-native blueprint: no floats, no tokenizer, no GEMM — computation is wave interference.
+- [DenseTap](https://github.com/kapildhinwa2010-dev/DenseTap) — Every transformer layer reads every previous layer — for 20 extra scalars. NumPy reference impl, gradient-verified, honest benchmarks.
 
 ### 🔧 Adaptive Plug-and-Play Layers (2)
 
@@ -35,7 +59,7 @@ I enjoy exploring new ideas in machine learning, language models, memory systems
 **Key Takeaway:**
 - Rule-dense, structured domains compress dramatically well, but general natural-language intelligence and reasoning cannot be replaced by compact coordinate/hash/rule memory alone — which motivated my shift toward practical plug-and-play memory layers like `fluidtech`.
 
-And all the toolkit(24 repos) and advance tools(94 repos) made by above mentioned 3 failed projects ...
+And all the toolkit(24 repos) and advance tools(95 repos) made by above mentioned 3 failed projects ...
 
 
 ### 🧪 Toolkit (24 tools!)
@@ -77,7 +101,7 @@ Small, honest, CI-verified research tools — every repo ships with bounded test
 
 > ✦ These projects are co-built with AI, but the ideas, direction, and system designs are mine. I use AI to help execute, test, and iterate on the concepts I want to explore.
 
-### 🔬 Advanced Toolkit (94 specialized tools)
+### 🔬 Advanced Toolkit (95 specialized tools)
 
 All repositories feature: CI workflows, CodeQL security analysis, comprehensive tests, professional documentation, and bugless Python code.
 
@@ -158,7 +182,9 @@ All repositories feature: CI workflows, CodeQL security analysis, comprehensive 
 - [HELIX-Serve](https://github.com/kapildhinwa2010-dev/HELIX-Serve) — HELIX serving system
 - [Compression-Serve](https://github.com/kapildhinwa2010-dev/Compression-Serve) — Compression serving
 - [Knowledge-Serve](https://github.com/kapildhinwa2010-dev/Knowledge-Serve) — Knowledge serving
+- [Memory-Serve](https://github.com/kapildhinwa2010-dev/Memory-Serve) — Memory serving
 - [Router-Serve](https://github.com/kapildhinwa2010-dev/Router-Serve) — Router serving
+- [Speed-Serve](https://github.com/kapildhinwa2010-dev/Speed-Serve) — Speed serving
 
 **Libraries:**
 
@@ -167,6 +193,11 @@ All repositories feature: CI workflows, CodeQL security analysis, comprehensive 
 - [Compression-Lib](https://github.com/kapildhinwa2010-dev/Compression-Lib) — Compression library
 - [Activation-Lib](https://github.com/kapildhinwa2010-dev/Activation-Lib) — Activation library
 - [Behavior-Lib](https://github.com/kapildhinwa2010-dev/Behavior-Lib) — Behavior library
+- [Knowledge-Lib](https://github.com/kapildhinwa2010-dev/Knowledge-Lib) — Knowledge library
+- [Memory-Lib](https://github.com/kapildhinwa2010-dev/Memory-Lib) — Memory library
+- [Router-Lib](https://github.com/kapildhinwa2010-dev/Router-Lib) — Router library
+- [Robustness-Lib](https://github.com/kapildhinwa2010-dev/Robustness-Lib) — Robustness library
+- [Speed-Lib](https://github.com/kapildhinwa2010-dev/Speed-Lib) — Speed library
 
 **Research Tools:**
 
@@ -175,6 +206,11 @@ All repositories feature: CI workflows, CodeQL security analysis, comprehensive 
 - [Behavior-Research](https://github.com/kapildhinwa2010-dev/Behavior-Research) — Behavior research tools
 - [Activation-Research](https://github.com/kapildhinwa2010-dev/Activation-Research) — Activation research tools
 - [Memory-Research](https://github.com/kapildhinwa2010-dev/Memory-Research) — Memory research tools
+- [Compression-Research](https://github.com/kapildhinwa2010-dev/Compression-Research) — Compression research tools
+- [Generalization-Research](https://github.com/kapildhinwa2010-dev/Generalization-Research) — Generalization research tools
+- [Knowledge-Research](https://github.com/kapildhinwa2010-dev/Knowledge-Research) — Knowledge research tools
+- [Robustness-Research](https://github.com/kapildhinwa2010-dev/Robustness-Research) — Robustness research tools
+- [Speed-Research](https://github.com/kapildhinwa2010-dev/Speed-Research) — Speed research tools
 
 **Testing Frameworks:**
 
@@ -198,21 +234,6 @@ All repositories feature: CI workflows, CodeQL security analysis, comprehensive 
 - [DNA-CNN](https://github.com/kapildhinwa2010-dev/DNA-CNN) — DNA-based CNN
 - [DNA-RNN](https://github.com/kapildhinwa2010-dev/DNA-RNN) — DNA-based RNN
 - [DNA-GAN](https://github.com/kapildhinwa2010-dev/DNA-GAN) — DNA-based GAN
-
-**Additional Tools:**
-
-- [NeuralCompress](https://github.com/kapildhinwa2010-dev/NeuralCompress) — Neural compression tools
-- [DeepAnalyze](https://github.com/kapildhinwa2010-dev/DeepAnalyze) — Deep analysis tools
-- [ModelLens](https://github.com/kapildhinwa2010-dev/ModelLens) — Model introspection lens
-- [KnowledgeNet](https://github.com/kapildhinwa2010-dev/KnowledgeNet) — Knowledge network
-- [MemoryFlow](https://github.com/kapildhinwa2010-dev/MemoryFlow) — Memory flow analysis
-- [ActivationNet](https://github.com/kapildhinwa2010-dev/ActivationNet) — Activation network
-- [BehaviorNet](https://github.com/kapildhinwa2010-dev/BehaviorNet) — Behavior network
-- [HELIX-Net](https://github.com/kapildhinwa2010-dev/HELIX-Net) — HELIX network
-- [DNA-Net](https://github.com/kapildhinwa2010-dev/DNA-Net) — DNA network
-- [CompressNet](https://github.com/kapildhinwa2010-dev/CompressNet) — Compression network
-- [RouterNet](https://github.com/kapildhinwa2010-dev/RouterNet) — Router network
-- [ServeNet](https://github.com/kapildhinwa2010-dev/ServeNet) — Serving network
 
 ---
 
